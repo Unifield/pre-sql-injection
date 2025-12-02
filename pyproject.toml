@@ -1,0 +1,20 @@
+[project]
+name = "pre-sql-injection"
+dynamic = ["version"]
+authors = [
+  { name="MSF" },
+]
+description = "sql injection pre-commit hook"
+requires-python = ">=3.12"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+dependencies = [
+ "autopep8",
+]
+[project.scripts]
+sql-injection = "sql_injection:main"
+

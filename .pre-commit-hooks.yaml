@@ -1,0 +1,6 @@
+-   id: pre-sql-injection
+    name: pre-sql-injection
+    description: Check sql injections in python code
+    entry: sql-injection
+    language: python
+    types: [python]
